@@ -1,0 +1,43 @@
+.services {
+    padding: 100px 10%;
+    background: #cfd2d3;
+    text-align: center;
+}
+
+.heading {
+    font-size: 45px;
+    margin-bottom: 60px;
+}
+
+.heading span {
+    color: #00abf0;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-box {
+    background: #c6c6c6;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    border: 2px solid #00abf0;
+}
+
+.service-box h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #00abf0;
+}
+
+.service-box p {
+    font-size: 15px;
+    line-height: 1.6;
+}
